@@ -2,7 +2,7 @@
 title: My experience of migrating from Google G-Suite to ProtonMail
 date: '2026-02-24T21:40:00+0100'
 tags: [Email, Privacy]
-popularRank: 4
+popularRank: 5
 ---
 
 For about 9 years, I've been a customer of Google G-Suite, using it
